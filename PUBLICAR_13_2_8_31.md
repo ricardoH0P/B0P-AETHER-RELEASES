@@ -5,11 +5,11 @@
 - **Repor** volta a ativar o plano de energia original quando repõe um ajuste de CPU.
 - Não altera a BIOS, HAGS, Frame Generation nem as opções gráficas do jogo.
 
-## Instalação
+## Estado do instalador
 
-- **Windows x64.** Na B0P instalada, abre **Definições → Atualizações → Procurar atualização**. O instalador pede confirmação; não é uma instalação silenciosa.
-- Para cópias portáteis ou versões sem atualizador, usa o [instalador manual](https://github.com/ricardoH0P/B0P-AETHER-RELEASES/releases/download/v13.2.8.31/Setup.exe).
-- Este Setup não inclui o pacote UE5 externo.
+> **13.2.8.31: distribuição pela app em pausa.** Foi reportado o erro 4551 no Windows ao executar o componente temporário do instalador. O canal oficial voltou à 13.2.8.7 enquanto o instalador é revisto. Se já tens a 13.2.8.31 instalada, não precisas de a desinstalar. Não desatives as proteções do Windows para executar o Setup.
+
+Este Setup não inclui o pacote UE5 externo.
 
 ## Ficheiro publicado
 
