@@ -2,11 +2,13 @@
 
 Este repositório público disponibiliza instaladores da **B0P AETHER** por GitHub Releases e atualizações pela aplicação através de [stable.json](stable.json). O código-fonte de desenvolvimento, backups e históricos pessoais não são publicados aqui.
 
-> **13.2.8.31: distribuição pela app em pausa.** Foi reportado o erro 4551 no Windows ao executar o componente temporário do instalador. O canal oficial voltou à 13.2.8.7 enquanto o instalador é revisto. Se já tens a 13.2.8.31 instalada, não precisas de a desinstalar. Não desatives as proteções do Windows para executar o Setup.
+## B0P AETHER 13.2.8.31 — Aurora
 
-## Versão oferecida pelo atualizador: 13.2.8.7
+As instalações com uma versão anterior a **13.2.8.31** podem obter a atualização na aplicação. Seleciona **Procurar atualização** e, quando a nova versão aparecer, **Descarregar e instalar**. Se já tens a 13.2.8.31, a aplicação não volta a propor a mesma versão.
 
-O [canal oficial](stable.json) voltou à [13.2.8.7](https://github.com/ricardoH0P/B0P-AETHER-RELEASES/releases/tag/13.2.8.7). As [notas da 13.2.8.31](PUBLICAR_13_2_8_31.md) ficarão disponíveis para referência.
+O instalador foi substituído em 20 de dezembro de 2026. **O novo Setup.exe não tem assinatura digital.** Se o Windows bloquear a instalação com o erro 4551, mantém as proteções ativas e comunica o erro.
+
+[Notas da versão](PUBLICAR_13_2_8_31.md) · [Ficheiros da versão 13.2.8.31](https://github.com/ricardoH0P/B0P-AETHER-RELEASES/releases/tag/v13.2.8.31) · [Somas SHA-256](SHA256SUMS.txt)
 
 ## Histórico
 
